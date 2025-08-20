@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fitness</title>
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.cdnfonts.com/css/miama" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+        @theme {
+        --color-clifford: #da373d;
+        --width-container: 1060px;
+        --font-inter: "Inter", sans-serif;
+        --font-miama:  'Miama', sans-serif;
+      }
+    </style>
+</head>
+
+<body>
+    <header class="  bg-linear-to-t from-[#111111] to-[#777777] relative ">
+        <section class="absolute top-0 left-0 w-full">
+            <!-- navbar start -->
+            <nav class="w-container mx-auto flex items-center justify-between pt-[57px] ">
+                <!-- logo -->
+                <div>
+                    <img src="images/logo.png" alt="logo" />
+                </div>
+                <!-- menu item -->
+                <div>
+                    <ul
+                        class="flex text-lg font-normal font-inter text-[#ffff] gap-x-[47px] p-1  border-1 border-[rgba(255,255,255,0.10)] rounded-[39px]">
+                        <li>
+                            <a href="#"
+                                class="hover:bg-[#E6533C] rounded-[46px] hover:font-semibold py-2 px-5 transition-colors duration-300 ">Home</a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="hover:bg-[#E6533C] rounded-[46px] hover:font-semibold py-2 px-5 transition-colors duration-300 ">Service</a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="hover:bg-[#E6533C] rounded-[46px] hover:font-semibold py-2 px-5 transition-colors duration-300 ">Contact</a>
+                        </li>
+                        <li>
+                            <a href="#"
+                                class="hover:bg-[#E6533C] rounded-[46px] hover:font-semibold py-2 px-5 transition-colors duration-300 ">About</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </section>
+
+        <!-- navbar end -->
+
+
+        <!-- banner start -->
+
+        <section class="w-container mx-auto flex justify-between items-center h-dvh pt-26">
+            <!-- banner text -->
+            <div class="w-[520px] space-y-7">
+                <h1 class="font-inter font-black text-[#FFFFFF] text-[78px] leading-[120%] ">Get body in <span
+                        class="font-miama text-[100px] font-normal">shape</span> & stay healthy</h1>
+                <p class="font-inter font-normal text-base leading-6 tracking-wider text-[rgba(255,255,255,0.50)]">A
+                    huge selection of health and fitness content, healthy recipes and transformation stories to help you
+                    get fit and stay fit!</p>
+                <!-- button -->
+                <div class="flex gap-x-4">
+                    <button type="button"><a href="#"
+                            class="font-inter font-semibold text-lg leading-5 text-[#FFFFFF] px-10 py-3 bg-[#E6533C] rounded-[46px]  border-1 border-transparent hover:border-white hover:bg-transparent transition-colors duration-300">Join
+                            Club Now!</a></button>
+                    <button type="button"><a href="#"
+                            class="font-inter font-semibold text-lg leading-5 text-[#FFFFFF] px-10 py-3 bg-transparent rounded-[46px]  border-1 hover:border-transparent border-white hover:bg-[#E6533C] transition-colors duration-300">Download
+                            App</a></button>
+                </div>
+            </div>
+
+            <!-- banner images -->
+            <div class="h-full relative">
+
+                <img src="images/banner_img.png" class="h-full object-contain" alt="banner_img">
+
+                <div
+                    class="absolute top-[95px] left-[220px] py-4 px-6 bg-[rgba(255,255,255,0.10)] w-fit rounded-xl border-1 border-[rgba(255,255,255,0.10)]">
+                    <p class="font-inter font-black text-[40px] leading-[40px] text-[#FFFFFF]">500+</p>
+                    <p class="font-inter font-normal text-[10px] leading-[20px] text-[rgba(255,255,255,0.65)]">Free
+                        Workout Videos</p>
+                </div>
+
+                <div class="absolute top-[40%] left-[-150px] cursor-pointer">
+                    <i class="fa-solid fa-play text-white "></i>
+                </div>
+                <div
+                    class="absolute bottom-[80px] left-[-120px] py-4 px-6 bg-[rgba(255,255,255,0.10)] w-fit rounded-xl border-1 border-[rgba(255,255,255,0.10)]">
+                    <div class="flex items-center gap-x-3">
+                        <div class="bg-[#E6533C] w-10 h-10 rounded-full ">
+                        </div>
+                        <div>
+                            <p class="font-inter font-black text-[40px] leading-[40px] text-[#FFFFFF]">350+</p>
+                            <p class="font-inter font-normal text-[13px] leading-[20px] text-[rgba(255,255,255,0.65)]">
+                                Video tutorial</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main class="bg-black">
+        <!-- habit part start -->
+        <section class="py-[100px]">
+            <div class="w-container mx-auto bg-[#8C6969] p-5">
+                <!-- section title -->
+                <div class="font-inter text-center">
+                    <h2 class="font-black text-5xl text-[#FFFFFF] leading-[120%]">
+                        Change Your Habits
+                    </h2>
+                    <p class="font-normal text-sm leading-6 text-[rgba(255,255,255,0.5)]">
+                        We believe fitness should be accessible to everyone, everywhere, regardless of income or <br>
+                        access to a gym.
+                    </p>
+
+                    <!-- card items -->
+                    <div class="flex justify-center items-center mt-14">
+                        <figure>
+                            <div class="w-[180px] h-[180px] rounded-full overflow-hidden mx-auto">
+                                <img src="images/habit-img-one.png" alt="habit-img-one">
+                            </div>
+                            <figcaption class="text-inter mt-7">
+                                <h6 class="font-semibold text-lg leading-[120%] text-[#FFFFFF]">Movement</h6>
+                                <p class="font-normal text-sm leading-6 text-[rgba(255,255,255,0.5)]"> We believe
+                                    fitness should be accessible to everyone</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure>
+                            <div class="w-[180px] h-[180px] rounded-full overflow-hidden  mx-auto">
+                                <img src="images/habit-img-two.png" alt="habit-img-two">
+                            </div>
+                            <figcaption class="text-inter mt-7">
+                                <h6 class="font-semibold text-lg leading-[120%] text-[#FFFFFF]">Movement</h6>
+                                <p class="font-normal text-sm leading-6 text-[rgba(255,255,255,0.5)]"> We believe
+                                    fitness should be accessible to everyone</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure>
+                            <div class="w-[180px] h-[180px] rounded-full overflow-hidden mx-auto">
+                                <img src="images/habit-img-three.png" alt="habit-img-three">
+                            </div>
+                            <figcaption class="text-inter mt-7">
+                                <h6 class="font-semibold text-lg leading-[120%] text-[#FFFFFF]">Movement</h6>
+                                <p class="font-normal text-sm leading-6 text-[rgba(255,255,255,0.5)]"> We believe
+                                    fitness should be accessible to everyone</p>
+                            </figcaption>
+                        </figure>
+
+                        <figure>
+                            <div class="w-[180px] h-[180px] rounded-full overflow-hidden mx-auto">
+                                <img src="images/habit-img-four.png" alt="habit-img-four">
+                            </div>
+                            <figcaption class="text-inter mt-7">
+                                <h6 class="font-semibold text-lg leading-[120%] text-[#FFFFFF]">Movement</h6>
+                                <p class="font-normal text-sm leading-6 text-[rgba(255,255,255,0.5)]"> We believe
+                                    fitness should be accessible to everyone</p>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </div>
+        </section>
+
+        <!-- habit part end -->
+
+        <!-- run part start -->
+        <section>
+            <div class="w-container mx-auto flex justify-between items-center bg-[#222222] p-8 rounded-2xl">
+
+                <!-- run info text -->
+                <div>
+                    <h2 class="font-black text-5xl text-[#FFFFFF] leading-[120%] w-[302px]">Run an Extra Mile Easily
+                    </h2>
+                    <p class="font-normal text-sm leading-6 text-[rgba(255,255,255,0.5)] w-[390px] mt-3 mb-10">
+                        We believe fitness should be accessible to everyone, everywhere, regardless of income or access
+                        to a gym. With hundreds of professional workouts.
+                    </p>
+                    <button type="button">
+                        <a href="#"
+                            class="font-inter font-semibold text-lg text-white leading-5 px-[72px] py-[16px] bg-[#E6533C]  rounded-[42px] hover:bg-transparent border-1 hover:border-[#ffff] border-transparent transition-colors duration-300">Join
+                            Now</a>
+                    </button>
+                </div>
+
+                <!-- run img  -->
+                <div>
+                    <img src="images/run-img.png" alt="run-img">
+                </div>
+            </div>
+        </section>
+        <!-- run part end -->
+
+        <!-- Exercises part start -->
+        <section class="mt-[100px] mb-[88px]">
+            <div class="w-container mx-auto">
+                <!-- section title -->
+                <div class="w-[590px]">
+                    <h2 class="font-black text-5xl text-[#FFFFFF] leading-[120%] ">Training's and Exercises</h2>
+                    <p class="font-normal text-sm leading-6 text-[rgba(255,255,255,0.5)]  mt-3 mb-10">
+                        We believe fitness should be accessible to everyone, everywhere, regardless of income or access
+                        to a gym.
+                    </p>
+                </div>
+
+                <!-- images gallary -->
+
+                <div class="flex flex-wrap">
+                    <figure class="relative  group cursor-pointer">
+                        <img src="images/excersices_img_one.png" alt="excersices_img_one">
+                        <div
+                            class="absolute  top-0 left-0 group-hover:w-full h-full bg-[rgba(6,255,209,0.5)] z-10 transition-all duration-300 ">
+                            <p
+                                class=" absolute bottom-7 left-5 hidden group-hover:block font-medium font-inter text-sm text-black">
+                                Lorem Ipsum
+                            </p>
+                        </div>
+                    </figure>
+                    <figure class="relative group cursor-pointer">
+                        <img src="images/excersices_img_two.png" alt="excersices_img_two">
+                        <div class="absolute  top-0 left-0 group-hover:w-full h-full bg-[rgba(255,0,0,0.3)] z-10 ">
+                            <p
+                                class=" absolute top-7 left-5 hidden group-hover:block font-medium font-inter text-sm text-white">
+                                Lorem Ipsum
+                            </p>
+                        </div>
+                    </figure>
+                    <figure class="relative group cursor-pointer">
+                        <img src="images/excersices_img_three.png" alt="excersices_img_three">
+                        <div class="absolute  top-0 left-0 group-hover:w-full h-full bg-[rgba(0,0,0,0.5)] z-10 ">
+                            <p
+                                class=" hidden group-hover:block absolute bottom-7 left-5 font-medium font-inter text-sm text-white w-[176px]">
+                                Leg Press: Works the quadriceps and glutes
+                            </p>
+                        </div>
+                    </figure>
+                    <figure class="relative group cursor-pointer">
+                        <img src="images/excersices_img_four.png" alt="excersices_img_four">
+                        <div class="absolute  top-0 left-0 group-hover:w-full h-full bg-[rgba(0,0,0,0.5)] z-10 ">
+                            <p
+                                class=" hidden group-hover:block absolute top-7 right-5 font-medium font-inter text-sm text-white">
+                                Leg Press: Works the quadriceps and glutes
+                            </p>
+                        </div>
+                    </figure>
+                    <figure class="relative   group cursor-pointer">
+                        <img src="images/excersices_img_five.png" alt="excersices_img_five">
+                        <div class="absolute  top-0 left-0 group-hover:w-full h-full bg-[rgba(68,255,0,0.3)] z-10 ">
+                            <p
+                                class=" hidden group-hover:block absolute bottom-7 left-5 font-medium font-inter text-sm text-white w-[176px]">
+                                Leg Press: Works the quadriceps and glutes
+                            </p>
+                        </div>
+                    </figure>
+                    <figure class="relative group cursor-pointer">
+                        <img src="images/excersices_img_six.png" alt="excersices_img_six">
+                        <div class="absolute  top-0 left-0 group-hover:w-full h-full bg-[rgba(0,72,255,0.3)] z-10 ">
+                            <p
+                                class=" hidden group-hover:block absolute bottom-7 left-5 font-medium font-inter text-sm text-white w-[176px]">
+                                Leg Press: Works the quadriceps and glutes
+                            </p>
+                        </div>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- excersices part end -->
+
+        <!-- BGMI part start -->
+
+        <section>
+            <div class="w-container mx-auto ">
+                <!-- section title -->
+                <div class="w-[590px] mx-auto pb-[40px]">
+                    <h2 class="font-black text-5xl text-[#FFFFFF] leading-[120%] ">BMI Calculator</h2>
+                    <p class="font-normal text-sm leading-6 text-[rgba(255,255,255,0.5)]  mt-3 mb-10">
+                        We believe fitness should be accessible to everyone, everywhere, regardless of income or access
+                        to a gym.
+                    </p>
+                </div>
+            </div>
+            <div class="bg-[#222222]">
+                <div class="w-container mx-auto py-[52px] flex justify-between">
+                    <!-- calculator chart -->
+                    <div>
+                        <h5 class="font-inter font-black text-3xl text-[#FFFFFF]">BMI Calculator Chart</h5>
+                        <table class="border-1 border-[rgba(255,255,255,0.10)] w-[310px] mt-[52px]">
+                            <tr
+                                class="font-inter font-medium text-base leading-[120%] text-[#FFFFFF] border-1 border-[rgba(255,255,255,0.10)]">
+                                <th class="border-1 py-2 border-[rgba(255,255,255,0.10)] text-start px-5">BMI </th>
+                                <th class="border-1 py-2 border-[rgba(255,255,255,0.10)] text-start px-5">Weight Status
+                                </th>
+                            </tr>
+                            <tr
+                                class=" font-inter font-normal text-sm text-[rgba(255,255,255,0.5)] border-1 border-[rgba(255,255,255,0.10)]">
+                                <td class="px-5 py-2 border-1 border-[rgba(255,255,255,0.10)]">Below 18.5</td>
+                                <td class="px-5 py-2 border-1 border-[rgba(255,255,255,0.10)]">Underweight</td>
+                            </tr>
+                            <tr
+                                class=" font-inter font-normal text-sm text-[rgba(255,255,255,0.5)] border-1 border-[rgba(255,255,255,0.10)]">
+                                <td class="px-5 py-2 border-1 border-[rgba(255,255,255,0.10)]">18.5 - 24.9</td>
+                                <td class="px-5 py-2 border-1 border-[rgba(255,255,255,0.10)]">Healthy</td>
+                            <tr
+                                class=" font-inter font-normal text-sm text-[rgba(255,255,255,0.5)] border-1 border-[rgba(255,255,255,0.10)]">
+                                <td class="px-5 py-2 border-1 border-[rgba(255,255,255,0.10)]">25.0 - 29.9</td>
+                                <td class="px-5 py-2 border-1 border-[rgba(255,255,255,0.10)]">Overweight</td>
+                            </tr>
+                            <tr
+                                class=" font-inter font-normal text-sm text-[rgba(255,255,255,0.5)] border-1 border-[rgba(255,255,255,0.10)]">
+                                <td class="px-5 py-2 border-1 border-[rgba(255,255,255,0.10)]">30.0 - and Above</td>
+                                <td class="px-5 py-2 border-1 border-[rgba(255,255,255,0.10)]">Obese</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <!-- calculator -->
+
+
+                    <div>
+                        <h2 class="font-black text-3xl text-[#FFFFFF] leading-[120%] ">Calculate your BMI</h2>
+                        <p class="font-normal text-sm leading-6 text-[rgba(255,255,255,0.5)]  mt-3 mb-10 w-[500px]">
+                            We believe fitness should be accessible to everyone, everywhere, regardless of income or
+                            access to a gym.
+                        </p>
+                        <div class="space-y-3">
+                            <fieldset>
+                                <input type="text" placeholder="Height/cm"
+                                    class="text-[rgba(255,255,255,0.60)] w-[280px] bg-[rgba(255,255,255,0.10)] px-5 py-3 rounded-lg">
+                                <input type="text" placeholder="Weight/kg"
+                                    class="text-[rgba(255,255,255,0.60)] w-[280px] bg-[rgba(255,255,255,0.10)] px-5 py-3 rounded-lg">
+                            </fieldset>
+                            <fieldset>
+                                <input type="text" placeholder="Age"
+                                    class="text-[rgba(255,255,255,0.60)] w-[280px] bg-[rgba(255,255,255,0.10)] px-5 py-3 rounded-lg">
+                                <select name="sex" id="sex"
+                                    class="text-[rgba(255,255,255,0.60)] w-[280px] bg-[rgba(255,255,255,0.10)] px-5 py-3 rounded-lg">
+                                    <option value="sex" selected class="text-black">sex</option>
+                                    <option value="male" class="text-black  ">Male</option>
+                                    <option value="female" class="text-black">Female</option>
+                                </select>
+                            </fieldset>
+                            <fieldset>
+                                <select name="" id=""
+                                    class="w-full text-[rgba(255,255,255,0.60)]  bg-[rgba(255,255,255,0.10)] px-5 py-3 rounded-lg">
+                                    <option value="one">Select an activity factor</option>
+                                    <option value="two" class="text-black">Gym</option>
+                                    <option value="two" class="text-black">Run</option>
+                                </select>
+                            </fieldset>
+                            <button type="button " class="mt-8">
+                        <a href="#"
+                            class="font-inter font-semibold text-lg text-white leading-5 px-[72px] py-[16px] bg-[#E6533C]  rounded-[42px] hover:bg-transparent border-1 hover:border-[#ffff] border-transparent transition-colors duration-300">
+                        Calculate
+                        </a>
+                    </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BGMI part end -->
+
+        <!-- team part start -->
+         <section class="py-[88px]">
+            <div class="w-container mx-auto">
+                <!-- section title -->
+                <div class="w-[590px] mx-auto pb-[40px] text-center">
+                    <h2 class="font-black text-5xl text-[#FFFFFF] leading-[120%] ">Meet Our Team</h2>
+                    <p class="font-normal text-sm leading-6 text-[rgba(255,255,255,0.5)]  mt-3 mb-10">
+                        We believe fitness should be accessible to everyone, everywhere, regardless of income or access
+                        to a gym.
+                    </p>
+                </div>
+
+                <!-- team gallary -->
+                 <div class="flex flex-wrap justify-center gap-5">
+                    <figure class="relative">
+                        <img src="images/team_img_one.png" alt="team_img_one">
+                        <figcaption class="absolute bottom-[16px] left-[19px] font-inter leading-[120%]">
+                            <h6 class="font-black text-xl text-[#FFFFFF]">Jerome Bell</h6>
+                            <p class="font-normal text-base text-[rgba(255,255,255,0.5)]">Trainer</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="relative">
+                        <img src="images/team_img_two.png" alt="team_img_two">
+                        <figcaption class="absolute bottom-[16px] left-[19px] font-inter leading-[120%]">
+                            <h6 class="font-black text-xl text-[#FFFFFF]">Cameron Williamson</h6>
+                            <p class="font-normal text-base text-[rgba(255,255,255,0.5)]">Trainer</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="relative">
+                        <img src="images/team_img_three.png" alt="team_img_three">
+                        <figcaption class="absolute bottom-[16px] left-[19px] font-inter leading-[120%]">
+                            <h6 class="font-black text-xl text-[#FFFFFF]">Darrell Steward</h6>
+                            <p class="font-normal text-base text-[rgba(255,255,255,0.5)]">Trainer</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="relative">
+                        <img src="images/team_img_four.png" alt="team_img_four">
+                        <figcaption class="absolute bottom-[16px] left-[19px] font-inter leading-[120%]">
+                            <h6 class="font-black text-xl text-[#FFFFFF]">Dianne Russell</h6>
+                            <p class="font-normal text-base text-[rgba(255,255,255,0.5)]">Trainer</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="relative">
+                        <img src="images/team_img_five.png" alt="team_img_five">
+                        <figcaption class="absolute bottom-[16px] left-[19px] font-inter leading-[120%]">
+                            <h6 class="font-black text-xl text-[#FFFFFF]">Cody Fisher</h6>
+                            <p class="font-normal text-base text-[rgba(255,255,255,0.5)]">Trainer</p>
+                        </figcaption>
+                    </figure>
+                    <figure class="relative">
+                        <img src="images/team_img_six.png" alt="team_img_six">
+                        <figcaption class="absolute bottom-[16px] left-[19px] font-inter leading-[120%]">
+                            <h6 class="font-black text-xl text-[#FFFFFF]">Theresa Webb</h6>
+                            <p class="font-normal text-base text-[rgba(255,255,255,0.5)]">Trainer</p>
+                        </figcaption>
+                    </figure>
+                 </div>
+            </div>
+         </section>
+
+         <!-- team part end -->
+    </main>
+         <!-- footer part start -->
+          <footer class="bg-[#222222] pt-[66px] pb-[35px]">
+            <div class="w-container mx-auto ">
+                <div class="flex justify-between ">
+                <!-- footer logo -->
+                 <div>
+                    <figure class="w-[400px]">
+                        <img src="images/footer_logo.png" alt="footer_logo">
+                        <figcaption class="font-inter font-normal text-sm tracking-[0.3px] text-[rgba(255,255,255,0.5)] pt-5">We believe fitness should be accessible to everyone, everywhere, regardless of income or access to a gym. With hundreds of professional workouts.</figcaption>
+                    </figure>
+                 </div>
+    
+                 <!-- footer menu -->
+                  <div class="flex gap-x-[152px] font-inter">
+                    <div>
+                        <h6 class="font-bold text-3xl text-[#FFFFFF] leading-[120%] pb-10">Get Started</h6>
+                        <ul class="font-normal text-xl text-[rgba(255,255,255,0.5)]  leading-[120%] space-y-5">
+                            <li>
+                                <a href="#">Service</a>
+                            </li>
+                            <li>
+                                <a href="#">Contact Us</a>
+                            </li>
+                            <li>
+                                <a href="#">Affiliate Program</a>
+                            </li>
+                            <li>
+                                <a href="#">About Us</a>
+                            </li>
+                        </ul>
+                    </div>
+    
+                    <div>
+                        <h6 class="font-bold text-3xl text-[#FFFFFF] leading-[120%] pb-10">Get Started</h6>
+                        <ul class="font-normal text-xl text-[rgba(255,255,255,0.5)] leading-[120%] space-y-5">
+                            <li>
+                                <a href="#">Fitness</a>
+                            </li>
+                            <li>
+                                <a href="#">Platform</a>
+                            </li>
+                            <li>
+                                <a href="#">Workout Libary</a>
+                            </li>
+                            <li>
+                                <a href="#">App Design</a>
+                            </li>
+                        </ul>
+                    </div>
+                  </div>              
+                </div>
+                <div class="mt-[79px]">
+                    <hr class="border-[rgba(255,255,255,0.10)] border-1">
+                    <p class="font-inter font-normal text-xl text-[rgba(255,255,255,0.5)] leading-[24px] tracking-[0.3px] text-center my-[35px]">
+                        All right reserved @Fitness 2025
+                    </p>
+                </div>
+            </div>
+          </footer>
+</body>
+
+</html>
